@@ -1,8 +1,8 @@
 param(
     [string]$Go = 'go',
     [string]$Sdk = $env:ANDROID_SDK_ROOT,
-    [string]$Version = '2026.11.2',
-    [string]$ExpectedSha256 = '2BD2340E2DBF57FF8CA47BB45534B94D8D8E2614305BB04A63672F5B843D77EE',
+    [string]$Version = '2026.12.0',
+    [string]$ExpectedSha256 = 'E6859FF84F2B6C626B92B7354D48ED51BF1AE752F99424279742C460E88010DE',
     [string]$ModMode = 'vendor',
     # Vendor Go module dependencies into the source tree before running
     # prepare-cloudflared.py, so its license scan sees vendor/ and the build
