@@ -1,4 +1,4 @@
-cloudflared vendored dependency licenses and notices (2026.12.0)
+cloudflared vendored dependency licenses and notices (2026.12.1)
 
 === vendor/github.com/BurntSushi/toml/COPYING ===
 The MIT License (MIT)
